@@ -1,0 +1,12 @@
+title: Strandline
+description: Player guide for Strandline, a co-op space game.
+baseurl: /Strandline
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+  - scope: { path: "ru" }
+    values: { layout: default, lang: ru }

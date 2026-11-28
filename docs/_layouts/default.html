@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}Strandline</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
+</head>
+<body>
+{% assign nav = site.data.nav[page.lang] %}
+{% if page.lang == "ru" %}{% assign other = page.url | remove_first: "/ru" %}{% assign other_label = "English" %}{% else %}{% assign other = page.url | prepend: "/ru" %}{% assign other_label = "Русский" %}{% endif %}
+<header class="top">
+  <a class="brand" href="{{ nav[0].url | relative_url }}">STRANDLINE</a>
+  <span class="eyebrow">{% if page.lang == "ru" %}справка{% else %}player guide{% endif %}</span>
+  <nav class="top-links">
+    <a href="https://github.com/gigavat/Strandline/releases">{% if page.lang == "ru" %}Скачать{% else %}Download{% endif %}</a>
+    <a href="{{ other | relative_url }}">{{ other_label }}</a>
+  </nav>
+</header>
+<div class="wrap">
+  <nav class="side" aria-label="Contents">
+    <details open>
+      <summary>{% if page.lang == "ru" %}Разделы{% else %}Contents{% endif %}</summary>
+      <ul>
+      {% for item in nav %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}</ul>
+    </details>
+  </nav>
+  <main class="content">
+    {{ content }}
+    {% for item in nav %}{% if item.url == page.url %}{% assign i = forloop.index %}{% endif %}{% endfor %}
+    {% if i and i < nav.size %}<p class="next"><a href="{{ nav[i].url | relative_url }}">{{ nav[i].title }} →</a></p>{% endif %}
+  </main>
+</div>
+<footer class="foot">Strandline · {% if page.lang == "ru" %}демо, версия 0.2{% else %}demo, version 0.2{% endif %}</footer>
+</body>
+</html>

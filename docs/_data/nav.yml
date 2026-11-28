@@ -1,0 +1,24 @@
+en:
+  - { url: /, title: "Overview" }
+  - { url: /start/, title: "Getting started" }
+  - { url: /flight/, title: "Flying" }
+  - { url: /combat/, title: "Combat" }
+  - { url: /stations/, title: "Stations and bars" }
+  - { url: /map/, title: "Map, jobs and your pilot" }
+  - { url: /sorties/, title: "Wormhole sorties" }
+  - { url: /planets/, title: "Planets" }
+  - { url: /crew/, title: "Playing with a crew" }
+  - { url: /controls/, title: "Controls" }
+  - { url: /faq/, title: "FAQ and known issues" }
+ru:
+  - { url: /ru/, title: "Обзор" }
+  - { url: /ru/start/, title: "Как начать" }
+  - { url: /ru/flight/, title: "Полёт" }
+  - { url: /ru/combat/, title: "Бой" }
+  - { url: /ru/stations/, title: "Станции и бары" }
+  - { url: /ru/map/, title: "Карта, задания, пилот" }
+  - { url: /ru/sorties/, title: "Вылазки в червоточины" }
+  - { url: /ru/planets/, title: "Планеты" }
+  - { url: /ru/crew/, title: "Игра экипажем" }
+  - { url: /ru/controls/, title: "Управление" }
+  - { url: /ru/faq/, title: "Вопросы и известные проблемы" }
