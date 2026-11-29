@@ -50,4 +50,4 @@ Both of you need the same build. Over the internet, use [Tailscale](https://tail
 - The Windows build is not signed.
 - The Linux build has not been tested on real Linux machines yet — reports are very welcome.
 
-Found something else? Please open an issue on [GitHub](https://github.com/gigavat/Strandline/issues) with what you did, what you expected and the log file.
+Found something else? Post it in #bug-reports on our [Discord](https://discord.gg/e5uufcYjY4) or open an issue on [GitHub](https://github.com/gigavat/Strandline/issues) — with what you did, what you expected and the log file.

@@ -8,7 +8,7 @@ title: Overview
 
 <figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="A Swift fighter in flight"></figure>
 
-This guide covers the free demo, version 0.2. [Download it on GitHub](https://github.com/gigavat/Strandline/releases).
+This guide covers the free demo, version 0.2. [Download it on GitHub](https://github.com/gigavat/Strandline/releases/latest). Questions, bugs, ideas and pilots to fly with — on our [Discord](https://discord.gg/e5uufcYjY4).
 
 <ul class="cards">
   <li><a href="{{ '/start/' | relative_url }}"><b>Getting started</b><span>Install, the lobby, your pilot, saving</span></a></li>
