@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/gigavat/Strandline/releases/latest"><img alt="Latest demo" src="https://img.shields.io/github/v/release/gigavat/Strandline?label=demo&style=for-the-badge&color=f2be5a&labelColor=0b1226"></a>
   <a href="https://github.com/gigavat/Strandline/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/gigavat/Strandline/total?style=for-the-badge&color=5aa9f2&labelColor=0b1226"></a>
-  <a href="https://discord.gg/e5uufcYjY4"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-7289da?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b1226"></a>
+  <a href="https://discord.gg/wCaDuG5e4b"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-7289da?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b1226"></a>
   <a href="https://gigavat.github.io/Strandline/"><img alt="Player guide" src="https://img.shields.io/badge/player%20guide-EN%20%2F%20RU-7bd88f?style=for-the-badge&labelColor=0b1226"></a>
 </p>
 
@@ -60,7 +60,7 @@ How to start, fly, fight, dock, take jobs and play with a crew — with screensh
 
 ## Feedback
 
-Join us on **[Discord](https://discord.gg/e5uufcYjY4)** — news, questions and pilots to fly with.
+Join us on **[Discord](https://discord.gg/wCaDuG5e4b)** — news, questions and pilots to fly with.
 
 Found a bug or have an idea? Post it in #bug-reports on Discord or [open an issue](https://github.com/gigavat/Strandline/issues): what you did, what you expected, your system, the version from the bottom right corner of the lobby and the log file `logs/godot.log` ([where it is](https://gigavat.github.io/Strandline/faq/)). The most useful thing to tell us is where you stopped playing and why.
 
@@ -74,7 +74,7 @@ Found a bug or have an idea? Post it in #bug-reports on Discord or [open an issu
 
 - **Скачать** — [последний релиз](https://github.com/gigavat/Strandline/releases/latest): macOS (подписано Apple), Windows (в SmartScreen «Подробнее → Выполнить в любом случае»), Linux и Steam Deck.
 - **Справка** — [на русском](https://gigavat.github.io/Strandline/ru/).
-- **Discord** — [наш сервер](https://discord.gg/e5uufcYjY4): новости, вопросы, напарники (по-русски можно).
+- **Discord** — [наш сервер](https://discord.gg/wCaDuG5e4b): новости, вопросы, напарники (по-русски можно).
 - **Ошибки и отзывы** — #bug-reports в Discord или [Issues](https://github.com/gigavat/Strandline/issues): что делали, что ожидали, версия из угла лобби и файл `logs/godot.log`.
 
 <sub>Made with <a href="https://godotengine.org">Godot</a>. © 2026 Andrei Grachev.</sub>

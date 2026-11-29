@@ -50,4 +50,4 @@ xattr -dr com.apple.quarantine Strandline.app
 - Сборка для Windows не подписана.
 - Сборку для Linux ещё не запускали на настоящих Linux-машинах — отзывы очень помогут.
 
-Нашли что-то ещё? Напишите в #bug-reports в нашем [Discord](https://discord.gg/e5uufcYjY4) или на [GitHub](https://github.com/gigavat/Strandline/issues): что делали, чего ждали, и приложите файл журнала.
+Нашли что-то ещё? Напишите в #bug-reports в нашем [Discord](https://discord.gg/wCaDuG5e4b) или на [GitHub](https://github.com/gigavat/Strandline/issues): что делали, чего ждали, и приложите файл журнала.
