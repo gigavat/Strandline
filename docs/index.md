@@ -10,6 +10,8 @@ title: Overview
 
 This guide covers the free demo, version 0.2. [Download it on GitHub](https://github.com/gigavat/Strandline/releases/latest). Questions, bugs, ideas and pilots to fly with — on our [Discord](https://discord.gg/wCaDuG5e4b).
 
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/_nhUs57JJ4A" title="Strandline trailer" style="width:100%;aspect-ratio:16/9;border:0" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></figure>
+
 <ul class="cards">
   <li><a href="{{ '/start/' | relative_url }}"><b>Getting started</b><span>Install, the lobby, your pilot, saving</span></a></li>
   <li><a href="{{ '/flight/' | relative_url }}"><b>Flying</b><span>Steering, cruise, lanes, autopilot, gates</span></a></li>

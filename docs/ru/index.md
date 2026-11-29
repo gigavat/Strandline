@@ -10,6 +10,8 @@ title: Обзор
 
 Справка описывает бесплатное демо, версию 0.2. [Скачать на GitHub](https://github.com/gigavat/Strandline/releases/latest). Вопросы, ошибки, идеи и напарники для полётов — в нашем [Discord](https://discord.gg/wCaDuG5e4b).
 
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/_nhUs57JJ4A" title="Трейлер Strandline" style="width:100%;aspect-ratio:16/9;border:0" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></figure>
+
 <ul class="cards">
   <li><a href="{{ '/ru/start/' | relative_url }}"><b>Как начать</b><span>Запуск, лобби, пилот, сохранение</span></a></li>
   <li><a href="{{ '/ru/flight/' | relative_url }}"><b>Полёт</b><span>Управление, круиз, трассы, автопилот, врата</span></a></li>
