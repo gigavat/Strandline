@@ -61,8 +61,9 @@ Job types:
 |---|---|
 | Bounty, raid, hunt | Fly to the place, destroy the target group. Bigger jobs include a group leader. |
 | Delivery, smuggling | Contract cargo goes into your hold. Fly to the destination and press **Deliver Cargo** in the jobs journal while docked there. |
+| Escort | The client's freighters wait for you outside and travel to another place in the system — with you, through cruise and lanes. Expect an ambush on the way; they show up in the **Group** tab of the contacts panel. |
 
-Jobs of the second tier need rank 2 with the employer. Losing your ship fails the active contracts and costs some standing with the employer.
+Bars only offer jobs in systems you can reach. Jobs of the second tier need rank 2 with the employer. Losing your ship fails the active contracts and costs some standing with the employer.
 
 ## Taking off
 

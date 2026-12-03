@@ -23,7 +23,7 @@ The flight HUD shows the connection quality under the hold line: **Link: N ms**.
 
 ## What the crew shares
 
-- **Free world.** Fly together across the systems. Enemies and loot are counted for the whole crew, not just for whoever is nearby: more pilots in the crew means more enemies.
+- **Free world.** Fly together across the systems. Enemies and loot are counted for the whole crew, not just for whoever is nearby: more pilots in the crew means more enemies. The host's difficulty applies to the whole crew.
 - **Quick events.** Wormhole sorties started from the lobby take the whole crew. Loot from a pocket goes into a common pot and is split when everyone is out.
 - **Contracts.** Jobs taken by any crewmate show up in everyone's journal. When the targets are destroyed, every pilot in the crew receives the **full** payment.
 - **Story.** Everyone has their own story step. Steps such as reaching a place or destroying a group count for every crewmate on the same step in the same system. If you fall behind (your ship was lost or you missed the rift), you catch up with the crew and keep the rewards.

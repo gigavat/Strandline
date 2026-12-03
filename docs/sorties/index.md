@@ -27,4 +27,4 @@ A sortie is a short event inside an unstable wormhole: a **pocket** of space wit
 
 <figure><img src="{{ '/assets/img/en/result.jpg' | relative_url }}" alt="Sortie result"><figcaption>After a sortie: what you brought out, the payment and your credits.</figcaption></figure>
 
-If the ship is destroyed in the pocket or does not get out in time, it is lost like anywhere else: ship, equipment and cargo. With a crew, loot goes into a common pot and is split when everyone is out.
+If the ship is shot down in the pocket, the pilot ejects in a capsule as anywhere else (see [Losing your ship](../combat/#losing-your-ship)). A ship that does not get out before the pocket collapses is lost entirely, with its equipment and cargo. With a crew, loot goes into a common pot and is split when everyone is out.

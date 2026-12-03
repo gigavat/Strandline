@@ -28,11 +28,15 @@ Each pilot is a separate `pilot_<number>.json`. The log is `logs/godot.log` — 
 
 ### Is there a pause?
 
-No. The game is built for co-op, so the world keeps running when a menu is open. Dock at a station before stepping away.
+In single player, yes: the <kbd>Esc</kbd> menu pauses the game. In a crew there is no pause — the world keeps running for everyone, so dock at a station before stepping away.
+
+### Can I make it easier or harder?
+
+Yes: **Easy**, **Normal** or **Hard** — in the lobby (the **Crew** panel) or in the <kbd>Esc</kbd> menu settings. It changes how many enemies you meet, how well they aim and how much jobs pay. In a crew the host's difficulty applies. See [Combat](../combat/#how-hard-is-it).
 
 ### What happens when my ship is destroyed?
 
-The ship, its equipment and its cargo are lost, and active contracts fail. You wake up at the last station or spaceport you visited with a basic Swift and starting equipment. Your credits stay. In the story, losing a ship sends you back to the last checkpoint.
+The pilot ejects in a capsule and the ship is towed to the last station or spaceport you visited with its hull at 10%. The cargo and one installed item are lost, active contracts fail, your credits stay. A ship left behind in a collapsed pocket is lost entirely — you get a basic Swift instead. In the story, losing a ship sends you back to the last checkpoint.
 
 ### My guns stopped firing
 
@@ -44,7 +48,7 @@ Both of you need the same build. Over the internet, use [Tailscale](https://tail
 
 ## Known issues in this demo
 
-- No pause, and no save during an on-foot fight (it restarts from the alarm).
+- No save during an on-foot fight (it restarts from the alarm).
 - Exploration sites on planets are not in the game yet: uninhabited planets only offer **Take off**.
 - Co-op connects directly by address, there is no matchmaking.
 - The Windows build is not signed.

@@ -11,6 +11,7 @@ title: Combat
 - **Right mouse button** fires. Guns turn toward the cursor, each within its own arc, so you aim with the mouse while steering with the left button.
 - The **yellow mark** in front of the selected target is the lead point: shoot there, not at the ship. Over an enemy it becomes a red ring with four teeth.
 - Guns draw **energy** from the ship's generator. A bigger ship has a stronger generator; a higher-class gun gives more damage per unit of energy.
+- The **weapons panel** (bottom right) shows every gun and why it is silent; click a gun to switch it off or on.
 - If a gun cannot reach the cursor it stays silent. Dots under the cursor show how many guns are blocked (red — at their limit), or the text **outside gun arcs** when none can reach.
 
 Special guns:
@@ -75,10 +76,12 @@ Destroyed ships drop containers with goods and sometimes their guns. Containers 
 
 ## How hard is it
 
-On the starting Swift, two pirates are a fair fight you should win. Three with a leader is a coin flip. Four is very hard — upgrade the ship first or bring a crew.
+On the starting Swift at **Normal** difficulty, two pirates are a fair fight you should win. Three with a leader is a coin flip. Four is very hard — upgrade the ship first or bring a crew.
+
+**Difficulty** is chosen in the lobby (the **Crew** panel) or in the <kbd>Esc</kbd> menu settings. **Easy** brings about a third fewer enemies, **Hard** about 40% more; enemies also aim a little worse or better, and jobs pay 10% less or 15% more. Loot, market prices and story rewards stay the same. In a crew, the host's difficulty applies to everyone.
 
 ## Losing your ship
 
 <figure><img src="{{ '/assets/img/en/ship_lost.jpg' | relative_url }}" alt="Ship lost window"><figcaption>What was lost and what stays.</figcaption></figure>
 
-The ship, its equipment and its cargo are gone, and active contracts fail. You start again at the last station or spaceport you visited, with a basic Swift and starting gear. Credits are kept. There is no insurance.
+The pilot ejects in a capsule and the wrecked ship is towed to the last station or spaceport you visited: hull at 10%, repairs cost credits. The cargo is gone, one installed item (a gun, a launcher or the shield) burns up, and active contracts fail. Credits, engine, scanner and ammo are kept. A ship left behind in a collapsed pocket is lost entirely — then a basic Swift waits for you.

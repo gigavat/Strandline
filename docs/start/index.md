@@ -46,4 +46,4 @@ A new game starts with a short story prologue at the “Salma Prime” spaceport
 
 ## Saving
 
-The game saves itself when you dock or land, when you go back to the lobby, and when you close the window in flight (then it remembers your spot in space). There is no pause: menus do not stop the world, so dock somewhere safe before stepping away.
+The game saves itself when you dock or land, when you go back to the lobby, and when you close the window in flight (then it remembers your spot in space). In single player the <kbd>Esc</kbd> menu pauses the game. In a crew there is no pause: menus do not stop the world, so dock somewhere safe before stepping away.

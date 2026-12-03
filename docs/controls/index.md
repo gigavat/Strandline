@@ -58,7 +58,8 @@ Hold <kbd>Shift</kbd> and press a movement key. Manoeuvres share a 3-second cool
 | Jobs journal | <kbd>J</kbd> |
 | Pilot and relations | <kbd>I</kbd> |
 | Cargo hold | <kbd>K</kbd> |
-| Menu and settings | <kbd>Esc</kbd> |
+| Contacts: group / next tab | <kbd>U</kbd> / <kbd>L</kbd> |
+| Menu and settings (pauses a single-player game) | <kbd>Esc</kbd> |
 | Fullscreen | <kbd>F11</kbd> |
 
 ## On foot
@@ -67,7 +68,8 @@ Hold <kbd>Shift</kbd> and press a movement key. Manoeuvres share a 3-second cool
 |---|---|
 | Move | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> |
 | Run / walk | <kbd>Shift</kbd> / <kbd>Alt</kbd> |
-| Crouch, take cover next to an object | <kbd>Ctrl</kbd> |
+| Crouch / stand up | <kbd>C</kbd> |
+| Take cover at the nearest object / leave cover | <kbd>Q</kbd> |
 | Jump, climb, vault | <kbd>Space</kbd> |
 | Roll | <kbd>X</kbd> |
 | Aim / fire | right / left mouse button |
