@@ -49,7 +49,6 @@ Both of you need the same build. Over the internet, use [Tailscale](https://tail
 ## Known issues in this demo
 
 - No save during an on-foot fight (it restarts from the alarm).
-- Exploration sites on planets are not in the game yet: uninhabited planets only offer **Take off**.
 - Co-op connects directly by address, there is no matchmaking.
 - The Windows build is not signed.
 - The Linux build has not been tested on real Linux machines yet — reports are very welcome.

@@ -41,7 +41,7 @@ A new game starts with a short story prologue at the “Salma Prime” spaceport
 
 <figure><img src="{{ '/assets/img/en/settings.jpg' | relative_url }}" alt="Settings"><figcaption><b>Esc</b> in flight opens the menu with settings. Changes apply at once.</figcaption></figure>
 
-- **Sound and Graphics:** volume of everything, effects and voices; fullscreen; picture quality (low, medium, high); art style — **Painted** (flat colours and ink outlines) or **3D** (regular materials and lighting); language. The game starts in English; Russian, with Russian voice-over, is one click away in the lobby settings.
+- **Sound and Graphics:** volume of everything, effects and voices; fullscreen; picture quality (low, medium, high); art style — **3D** (regular materials and lighting, the default) or **Painted** (flat colours and ink outlines); language. The game starts in English; Russian, with Russian voice-over, is one click away in the lobby settings.
 - **Controls** and **On Foot:** turn sensitivity and every key. Click an action, then press the new key; if the key is taken, the game offers to swap.
 
 ## Saving

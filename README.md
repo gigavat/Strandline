@@ -33,8 +33,8 @@ The demo is free. It has four star systems, the story prologue with optional tra
     <td><img src="docs/assets/img/en/bar.jpg" alt="Station bar"><br><b>Work from the bars</b> — bounties, raids, deliveries and smuggling handed out by people in every station bar.</td>
   </tr>
   <tr>
-    <td><img src="docs/assets/img/city.jpg" alt="Planet city"><br><b>Land on planets</b> — enter the atmosphere and set down in a city.</td>
-    <td><img src="docs/assets/img/foot.jpg" alt="On-foot firefight"><br><b>On foot</b> — a firefight with pirates across the Mesa station.</td>
+    <td><img src="docs/assets/img/city.jpg" alt="Planet city"><br><b>Land on planets</b> — set down in a city, or at a landing site and go out on foot.</td>
+    <td><img src="docs/assets/img/foot.jpg" alt="On-foot firefight"><br><b>On foot</b> — a firefight on the Mesa station and a fight for the looters' transmitter at Last Ford, with your ship's fire on call.</td>
   </tr>
   <tr>
     <td><img src="docs/assets/img/lane.jpg" alt="Trade lane"><br><b>Trade lanes and gates</b> — cruise between stations, jump to neighbouring systems.</td>

@@ -74,5 +74,9 @@ Hold <kbd>Shift</kbd> and press a movement key. Manoeuvres share a 3-second cool
 | Roll | <kbd>X</kbd> |
 | Aim / fire | right / left mouse button |
 | Reload | <kbd>R</kbd> |
-| Carbine / pistol / shotgun | <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> |
+| Carbine / pistol / shotgun (press again to put it away) | <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> |
+| Take, use, pick up a weapon, board the ship | <kbd>F</kbd> |
+| Stim (heals at once) | <kbd>V</kbd> |
+| Call wheel: supplies, ship fire, rocket barrage, landing beacon | hold <kbd>Tab</kbd>, release on a call |
+| Throw the call marker | hold and release the left mouse button |
 | Help a downed crewmate up | hold <kbd>F</kbd> next to them |
