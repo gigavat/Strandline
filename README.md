@@ -19,7 +19,7 @@
 
 The demo is free. It has four star systems, the story prologue with optional training and the first act, English and Russian with voiced dialogue in both.
 
-<p align="center"><a href="https://youtu.be/_nhUs57JJ4A"><img src="docs/assets/readme/trailer.jpg" alt="Watch the trailer on YouTube" width="80%"></a><br><a href="https://youtu.be/_nhUs57JJ4A"><b>▶ Watch the trailer on YouTube</b></a></p>
+<p align="center"><a href="https://youtu.be/e9O0lAy2imM"><img src="docs/assets/readme/trailer.jpg" alt="Watch the trailer on YouTube" width="80%"></a><br><a href="https://youtu.be/e9O0lAy2imM"><b>▶ Watch the trailer on YouTube</b></a></p>
 
 ## In the demo
 
@@ -74,7 +74,7 @@ Found a bug or have an idea? Post it in #bug-reports on Discord or [open an issu
 
 - **Скачать** — [последний релиз](https://github.com/gigavat/Strandline/releases/latest): macOS (подписано Apple), Windows (в SmartScreen «Подробнее → Выполнить в любом случае»), Linux и Steam Deck.
 - **Справка** — [на русском](https://gigavat.github.io/Strandline/ru/).
-- **Трейлер** — [на YouTube](https://youtu.be/_nhUs57JJ4A).
+- **Трейлер** — [на YouTube](https://youtu.be/e9O0lAy2imM).
 - **Discord** — [наш сервер](https://discord.gg/wCaDuG5e4b): новости, вопросы, напарники (по-русски можно).
 - **Ошибки и отзывы** — #bug-reports в Discord или [Issues](https://github.com/gigavat/Strandline/issues): что делали, что ожидали, версия из угла лобби и файл `logs/godot.log`.
 
