@@ -36,7 +36,7 @@ Yes: **Easy**, **Normal** or **Hard** — in the lobby (the **Crew** panel) or i
 
 ### What happens when my ship is destroyed?
 
-The pilot ejects in a capsule and the ship is towed to the last station or spaceport you visited with its hull at 10%. The cargo and one installed item are lost, active contracts fail, your credits stay. A ship left behind in a collapsed pocket is lost entirely — you get a basic Swift instead. In the story, losing a ship sends you back to the last checkpoint.
+The pilot ejects in a capsule and the ship is towed to the last station or spaceport you visited with its hull at 10%. The cargo and one installed item are lost, active contracts fail, your credits stay. A ship left behind in a collapsed pocket comes back the same way, at 10% hull: salvagers bring it in and send you a bill, the cargo is lost, the installed gear stays. In a story chapter, losing a ship sends you back to the last checkpoint.
 
 ### My guns stopped firing
 
@@ -49,8 +49,8 @@ Both of you need the same build. Over the internet, use [Tailscale](https://tail
 ## Known issues in this demo
 
 - No save during an on-foot fight (it restarts from the alarm).
-- Co-op connects directly by address, there is no matchmaking.
+- Co-op connects directly by address (Tailscale or an open port); there is no matchmaking yet.
 - The Windows build is not signed.
-- The Linux build has not been tested on real Linux machines yet — reports are very welcome.
+- The Windows and Linux builds have not been tested on many machines yet — reports are very welcome.
 
 Found something else? Post it in #bug-reports on our [Discord](https://discord.gg/wCaDuG5e4b) or open an issue on [GitHub](https://github.com/gigavat/Strandline/issues) — with what you did, what you expected and the log file.

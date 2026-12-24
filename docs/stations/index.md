@@ -14,6 +14,14 @@ Select a station (click it, or pick it on the map) and press <kbd>F</kbd>.
 
 A station whose faction is hostile to you will refuse docking. Very large freighters do not fit into station bays at all.
 
+### Frigates
+
+The Commonwealth frigate **Ranger** is parked by the lane rings in Meridian. It takes ships like a station: select it and press <kbd>F</kbd>, and your ship flies into its hangar through the shield field across the doors. On board you can repair, change your outfitting and restock ammo and supplies.
+
+<figure><img src="{{ '/assets/img/en/frigate.jpg' | relative_url }}" alt="Flying into the frigate Ranger"><figcaption>Coming into the hangar of the frigate “Ranger” through the shield field.</figcaption></figure>
+
+The pirate frigate **Gaff** is parked in Stillwater, away from the usual routes. It is hostile and will not let you dock: it has a shield, turrets, missile launchers, a wing of fighters and a main gun that marks its target with a beam before it fires. After act 1 you can also fight it in the **Raider Gaff** operation from the lobby.
+
 ## The station menu
 
 After docking, the station menu opens. The ship stays on its pad behind the menu.

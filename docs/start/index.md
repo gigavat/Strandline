@@ -20,14 +20,23 @@ The demo is tested on Apple Silicon Macs. On Windows and Linux it needs a graphi
 
 The game opens in the lobby, right where your pilot last left their ship: in a hangar, at a spaceport or out in space.
 
-<figure><img src="{{ '/assets/img/en/lobby.jpg' | relative_url }}" alt="The lobby in the Anchor station hangar"><figcaption>The lobby. Left — what to do next, right — your crew, bottom — your location, credits and ship.</figcaption></figure>
+<figure><img src="{{ '/assets/img/en/lobby.jpg' | relative_url }}" alt="The lobby in the Anchor station hangar"><figcaption>The lobby. The menu is at the top, your crew at the top right; the bottom line shows what you picked.</figcaption></figure>
 
-- **Free World** — continue playing from where you are.
-- **Quick Events** — jump straight into a wormhole sortie (see [Wormhole sorties](../sorties/)).
-- **My Pilot** — your pilot card, ship and cargo; switch, create or delete pilots here.
-- **Relations and Ranks** — how the factions see you.
+- **Operations** — opens the **Where to** window (below).
+- **Hangar** — the services of the station or spaceport where your ship stands: trade, outfitting, shipyard, bar (see [Stations and bars](../stations/)).
+- **My Pilot** — your pilot card, ship and cargo, relations and ranks with the factions; switch, create or delete pilots here.
 - **Settings** — sound, picture quality, art style and key bindings.
-- **Crew** (right) — open your lobby to friends or join theirs (see [Playing with a crew](../crew/)).
+- **Crew** (top right) — open your lobby to friends or join theirs (see [Playing with a crew](../crew/)).
+
+The line at the bottom shows what you are about to do. **Where to** changes it, **Start** launches.
+
+### Where to
+
+<figure><img src="{{ '/assets/img/en/where_to.jpg' | relative_url }}" alt="The Where to window"><figcaption><b>Where to</b>: the story, the free world and operations in one window. Pick a card on the left, read it on the right and press <b>Select</b>.</figcaption></figure>
+
+- **Story** — the next chapter. Chapters start from the lobby: a short briefing with the client, then you start right where the chapter begins, and a debrief waits back in the lobby.
+- **Free World** — continue playing from where you are.
+- **Operations** — short missions for a client, for pay: in a wormhole pocket or on a planet (see [Operations and wormholes](../sorties/)).
 
 ## Your pilot
 
@@ -42,7 +51,7 @@ A new game starts with a short story prologue at the “Salma Prime” spaceport
 <figure><img src="{{ '/assets/img/en/settings.jpg' | relative_url }}" alt="Settings"><figcaption><b>Esc</b> in flight opens the menu with settings. Changes apply at once.</figcaption></figure>
 
 - **Sound and Graphics:** volume of everything, effects and voices; fullscreen; picture quality (low, medium, high); art style — **3D** (regular materials and lighting, the default) or **Painted** (flat colours and ink outlines); language. The game starts in English; Russian, with Russian voice-over, is one click away in the lobby settings.
-- **Controls** and **On Foot:** turn sensitivity and every key. Click an action, then press the new key; if the key is taken, the game offers to swap.
+- **Flight controls** and **Ground controls:** turn sensitivity and every key. Click an action, then press the new key; if the key is taken, the game offers to swap.
 
 ## Saving
 

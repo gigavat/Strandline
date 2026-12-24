@@ -21,12 +21,21 @@ Strandline is built for co-op. One player hosts the crew from the lobby, the oth
 
 The flight HUD shows the connection quality under the hold line: **Link: N ms**. A yellow line means messages arrive late or get lost.
 
+## The crew lobby
+
+- Every pilot gets their own strip of the lobby background, so you see where each crewmate's ship is parked.
+- The host picks where the crew goes in **Where to**. The others can press **I want this** on a card; everyone sees the mark.
+- The crew launches when everyone has pressed **Ready**. A pilot whose ship cannot get to the place (a gate will not let them through) does not hold the others back.
+- Pilots still out in the world get a call to come back to the lobby.
+- If you drop out (lost connection, the game closed), **Return to the crew** in the lobby takes you back, even after restarting the game. Your ship or your character waited where you left them, and enemies could still hit them.
+- If the host leaves, the next pilot in the crew becomes the host and the operation goes on.
+
 ## What the crew shares
 
 - **Free world.** Fly together across the systems. Enemies and loot are counted for the whole crew, not just for whoever is nearby: more pilots in the crew means more enemies. The host's difficulty applies to the whole crew.
-- **Quick events.** Wormhole sorties started from the lobby take the whole crew. Loot from a pocket goes into a common pot and is split when everyone is out.
+- **Operations.** An operation started from the lobby takes the whole crew, and every pilot gets the full pay. Loot from a pocket goes into a common pot and is split when everyone is out.
 - **Contracts.** Jobs taken by any crewmate show up in everyone's journal. When the targets are destroyed, every pilot in the crew receives the **full** payment.
-- **Story.** Everyone has their own story step. Steps such as reaching a place or destroying a group count for every crewmate on the same step in the same system. If you fall behind (your ship was lost or you missed the rift), you catch up with the crew and keep the rewards.
+- **Story.** Everyone has their own story step. Chapters start from the lobby for the whole crew, with a briefing everyone sees. Steps such as reaching a place or destroying a group count for every crewmate on the same step. Helping a crewmate who is behind in the story pays you too.
 
 <figure><img src="{{ '/assets/img/crew_fight.jpg' | relative_url }}" alt="A crew fighting pirates together"></figure>
 
@@ -34,4 +43,4 @@ The flight HUD shows the connection quality under the hold line: **Link: N ms**.
 
 <figure><img src="{{ '/assets/img/foot.jpg' | relative_url }}" alt="A firefight on foot on the Mesa station"></figure>
 
-During the station raid each player controls their own hero. A hero at zero health is **downed**, not killed: a crewmate holds <kbd>F</kbd> next to them to help them up — there is no time limit, and a red marker shows where the downed player is. If the whole crew is down, the fight restarts from the alarm. Before boarding the ships everyone gathers inside the marked circle.
+On a planet the crew lands at the same place together. A latecomer jumps out of their ship on the move right next to the crew. During the station raid each player controls their own hero. A hero at zero health is **downed**, not killed: a crewmate holds <kbd>F</kbd> next to them to help them up — there is no time limit, and a red marker shows where the downed player is. In a story chapter, if the whole crew is down, the fight restarts from the last checkpoint; an ordinary operation has no checkpoints, so it fails. Before boarding the ships everyone gathers inside the marked circle.

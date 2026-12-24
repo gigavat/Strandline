@@ -17,15 +17,15 @@
 
 **Strandline** is a co-op space game in the spirit of classic space sims. Fly your own ship, trade between stations, take jobs from people in station bars, fight pirates up close and dive into unstable wormholes before the pocket collapses — alone or with a crew of up to four.
 
-The demo is free. It has four star systems, the story prologue with optional training and the first act, English and Russian with voiced dialogue in both.
+The demo has four star systems, the story prologue with optional training and the first act, English and Russian with voiced dialogue in both.
 
-<p align="center"><a href="https://youtu.be/e9O0lAy2imM"><img src="docs/assets/readme/trailer.jpg" alt="Watch the trailer on YouTube" width="80%"></a><br><a href="https://youtu.be/e9O0lAy2imM"><b>▶ Watch the trailer on YouTube</b></a></p>
+<p align="center"><a href="https://youtu.be/3ATYsQrKF28"><img src="docs/assets/readme/trailer.jpg" alt="Watch the trailer on YouTube" width="80%"></a><br><a href="https://youtu.be/3ATYsQrKF28"><b>▶ Watch the trailer on YouTube</b></a></p>
 
 ## In the demo
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/img/crew_fight.jpg" alt="Crew fight near a star"><br><b>Fly with a crew</b> — up to four pilots; enemies and loot scale with the crew, contracts pay everyone.</td>
+    <td width="50%"><img src="docs/assets/img/crew_fight.jpg" alt="Crew fight near a star"><br><b>Fly with a crew</b> — up to four pilots launch story chapters and operations together from the lobby; enemies and loot scale with the crew, contracts pay everyone.</td>
     <td width="50%"><img src="docs/assets/img/fight_shield.jpg" alt="Dogfight"><br><b>Fight up close</b> — mouse steering, guns with firing arcs, shields with damage types, missiles, flares and manoeuvres.</td>
   </tr>
   <tr>
@@ -34,7 +34,7 @@ The demo is free. It has four star systems, the story prologue with optional tra
   </tr>
   <tr>
     <td><img src="docs/assets/img/city.jpg" alt="Planet city"><br><b>Land on planets</b> — set down in a city, or at a landing site and go out on foot.</td>
-    <td><img src="docs/assets/img/foot.jpg" alt="On-foot firefight"><br><b>On foot</b> — a firefight on the Mesa station and a fight for the looters' transmitter at Last Ford, with your ship's fire on call.</td>
+    <td><img src="docs/assets/img/foot.jpg" alt="On-foot firefight"><br><b>On foot</b> — a firefight on the Mesa station and a fight for the looters' transmitter at Last Ford, with shield domes, sentry turrets and your ship's fire on call.</td>
   </tr>
   <tr>
     <td><img src="docs/assets/img/lane.jpg" alt="Trade lane"><br><b>Trade lanes and gates</b> — cruise between stations, jump to neighbouring systems.</td>
@@ -70,11 +70,11 @@ Found a bug or have an idea? Post it in #bug-reports on Discord or [open an issu
 
 **Strandline** — кооперативная космическая игра в духе классических космосимов: свой корабль, торговля между станциями, работа от людей в барах, ближний бой с пиратами и вылазки в нестабильные червоточины — одному или экипажем до четырёх.
 
-Демо бесплатное: четыре системы, пролог с обучением и первый акт, английский и русский язык с озвучкой. Игра запускается на английском, русский включается в лобби: **Settings → Language → Русский**.
+В демо четыре системы, пролог с обучением и первый акт, английский и русский язык с озвучкой. Игра запускается на английском, русский включается в лобби: **Settings → Language → Русский**.
 
 - **Скачать** — [последний релиз](https://github.com/gigavat/Strandline/releases/latest): macOS (подписано Apple), Windows (в SmartScreen «Подробнее → Выполнить в любом случае»), Linux и Steam Deck.
 - **Справка** — [на русском](https://gigavat.github.io/Strandline/ru/).
-- **Трейлер** — [на YouTube](https://youtu.be/e9O0lAy2imM).
+- **Трейлер** — [на YouTube](https://youtu.be/3ATYsQrKF28).
 - **Discord** — [наш сервер](https://discord.gg/wCaDuG5e4b): новости, вопросы, напарники (по-русски можно).
 - **Ошибки и отзывы** — #bug-reports в Discord или [Issues](https://github.com/gigavat/Strandline/issues): что делали, что ожидали, версия из угла лобби и файл `logs/godot.log`.
 

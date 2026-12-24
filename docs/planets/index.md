@@ -35,16 +35,37 @@ On a site you walk out next to your ship. Pick up resources and items with <kbd>
 
 **Last Ford** is a combat site. Plant a charge on the looters' transmitter and hold it while they come in waves; they will try to pull the charge. Your ship waits in orbit, and from there it can help you (see below). When the transmitter blows, throw a landing beacon, wait for the ship and board it to get paid.
 
+### Uplink
+
+The **Uplink** operation starts from the lobby and lands you straight at the Old Riverbed Grove. Walk up to the old terminal and press <kbd>F</kbd> to start the transmission; it takes three minutes. Looters come in waves and try to wreck the terminal, so keep them away from it. Every so often the terminal glitches and the transmission stops: press <kbd>F</kbd> at the terminal to restart it. When the transmission is through, throw a landing beacon and board your ship to get paid. With a crew, everyone lands at the grove together.
+
+<figure><img src="{{ '/assets/img/en/uplink.jpg' | relative_url }}" alt="The uplink terminal in the grove"><figcaption>The terminal in the grove: <kbd>F</kbd> starts the transmission.</figcaption></figure>
+
 ### Calls
 
 Hold <kbd>Tab</kbd> for the call wheel and release it on the call you want. Then hold the left mouse button to see where the marker will land and release to throw it, like a grenade.
 
-- **Supplies**: a pod with ammo and medkits lands on the marker.
+- **Supplies**: a pod with ammo and medkits lands inside the circle. It crushes whoever stands under it and stays on the ground as cover; take the boxes out one by one with <kbd>F</kbd>.
+- **Dome** and **Sentry Turret**: modules from your hold (see below).
 - **Ship fire**: your ship fires a salvo into the red circle.
 - **Rocket barrage**: rockets from your ship's launchers cover a wide circle. It uses up rockets on board.
 - **Landing beacon**: the ship lands in the green circle if there is room for it.
 
 Stay out of the red circles yourself. Ship weapons hit people on foot hard.
+
+### Ground modules
+
+Supplies, the dome and the turrets are **modules**. Buy them at a station in **Outfitting → Ground supplies** and carry them in your hold; each takes one space. Every call uses up one module.
+
+- **Supply modules** — Light, Field and Medical: different mixes of ammo and medkits.
+- **Dome** Mk I–III — a shield dome over the spot. Bullets from outside do not get through, people walk in and out freely. It fades with time or when it has taken too many hits.
+- **Sentry Turret** Mk I (machine gun) and Mk II (autocannon) — drops in a pod, unfolds and fires at enemies until it runs out of ammo, then blows up.
+
+The <kbd>Tab</kbd> wheel has its own sector for every kind of module in your hold.
+
+<figure><img src="{{ '/assets/img/en/wheel.jpg' | relative_url }}" alt="The call wheel with modules"><figcaption>The call wheel: ship calls at the top, and a sector for every module in the hold with its count and recharge.</figcaption></figure>
+
+<figure><img src="{{ '/assets/img/en/dome.jpg' | relative_url }}" alt="A shield dome on Last Ford"><figcaption>A dome on Last Ford: bullets from outside stop at the shield.</figcaption></figure>
 
 Orm and Tisa have nowhere to land: the menu only offers **Take off**.
 

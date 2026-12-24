@@ -8,9 +8,9 @@ title: Обзор
 
 <figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="«Стриж» в полёте"></figure>
 
-Справка описывает бесплатное демо, версию 0.4. [Скачать на GitHub](https://github.com/gigavat/Strandline/releases/latest). Вопросы, ошибки, идеи и напарники для полётов — в нашем [Discord](https://discord.gg/wCaDuG5e4b).
+Справка описывает демо, версию 0.5. [Скачать на GitHub](https://github.com/gigavat/Strandline/releases/latest). Вопросы, ошибки, идеи и напарники для полётов — в нашем [Discord](https://discord.gg/wCaDuG5e4b).
 
-<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/e9O0lAy2imM" title="Трейлер Strandline" style="width:100%;aspect-ratio:16/9;border:0" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></figure>
+<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/3ATYsQrKF28" title="Трейлер Strandline" style="width:100%;aspect-ratio:16/9;border:0" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></figure>
 
 <ul class="cards">
   <li><a href="{{ '/ru/start/' | relative_url }}"><b>Как начать</b><span>Запуск, лобби, пилот, сохранение</span></a></li>
@@ -18,7 +18,7 @@ title: Обзор
   <li><a href="{{ '/ru/combat/' | relative_url }}"><b>Бой</b><span>Орудия, щиты, ракеты, фигуры пилотажа</span></a></li>
   <li><a href="{{ '/ru/stations/' | relative_url }}"><b>Станции и бары</b><span>Торговля, оснащение, верфь, работа</span></a></li>
   <li><a href="{{ '/ru/map/' | relative_url }}"><b>Карта, задания, пилот</b><span>Карта, журнал, трюм, отношения</span></a></li>
-  <li><a href="{{ '/ru/sorties/' | relative_url }}"><b>Вылазки</b><span>Короткие события с таймером и добычей</span></a></li>
+  <li><a href="{{ '/ru/sorties/' | relative_url }}"><b>Операции и червоточины</b><span>Задания из лобби, карманы с таймером и добычей</span></a></li>
   <li><a href="{{ '/ru/planets/' | relative_url }}"><b>Планеты</b><span>Вход в атмосферу, города, взлёт</span></a></li>
   <li><a href="{{ '/ru/crew/' | relative_url }}"><b>Игра экипажем</b><span>Хост, подключение, что общее</span></a></li>
   <li><a href="{{ '/ru/controls/' | relative_url }}"><b>Управление</b><span>Все клавиши по умолчанию</span></a></li>
@@ -29,7 +29,7 @@ title: Обзор
 
 | Система | Места |
 |---|---|
-| **Меридиан** — пространство Содружества, здесь начинается игра | станция «Якорь», рудник «Кобальт-7», космопорт «Сальма-Прайм»; планеты Сальма, Орм, Тиса |
+| **Меридиан** — пространство Содружества, здесь начинается игра | станция «Якорь», рудник «Кобальт-7», космопорт «Сальма-Прайм», фрегат Содружества «Рейнджер»; планеты Сальма, Орм, Тиса |
 | **Пепельный Предел** | верфь «Гелиос», вольный порт «Зола», космопорт «Кальдера»; планеты Гарь, Шлак |
 | **Сьерра** — за охраняемым шлюзом червоточины | станция «Меса», рудник «Серебряный», космопорт «Верде»; планеты Верде, Кордон |
 | **Штиль** — скрыт, путь туда находится по сюжету | гавань «Омут» |
