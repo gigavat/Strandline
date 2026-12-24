@@ -25,20 +25,24 @@ The demo has four star systems, the story prologue with optional training and th
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/img/crew_fight.jpg" alt="Crew fight near a star"><br><b>Fly with a crew</b> — up to four pilots launch story chapters and operations together from the lobby; enemies and loot scale with the crew, contracts pay everyone.</td>
-    <td width="50%"><img src="docs/assets/img/fight_shield.jpg" alt="Dogfight"><br><b>Fight up close</b> — mouse steering, guns with firing arcs, shields with damage types, missiles, flares and manoeuvres.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/crew.jpg" alt="Crew lobby with three pilots, each in their own strip"><br><b>Fly with a crew</b>: up to four pilots meet in the lobby, pick a chapter or an operation and launch together. If someone drops out, they can come back to the same place.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/bar.jpg" alt="Foreman Tarn talking in a station bar"><br><b>A story in chapters</b>: the prologue and all of act 1, voiced in English and Russian. Play it alone or with a crew, and pick up side jobs from people in station bars.</td>
   </tr>
   <tr>
-    <td><img src="docs/assets/img/en/pocket.jpg" alt="Wormhole sortie"><br><b>Wormhole sorties</b> — short events with a timer: grab the cargo, beat the waves, get out before the pocket collapses.</td>
-    <td><img src="docs/assets/img/en/bar.jpg" alt="Station bar"><br><b>Work from the bars</b> — bounties, raids, deliveries and smuggling handed out by people in every station bar.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/fight.jpg" alt="A pirate ship blowing up in a dogfight"><br><b>Dogfights</b>: mouse steering, guns with firing arcs, shields with damage types, missiles, flares and manoeuvres.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/gaff.jpg" alt="The pirate frigate Gaff under fire"><br><b>Raider Gaff</b>: a pirate frigate with a shield, turrets, missile launchers, fighters and a main gun you don't want to be in front of. Best with a crew.</td>
   </tr>
   <tr>
-    <td><img src="docs/assets/img/city.jpg" alt="Planet city"><br><b>Land on planets</b> — set down in a city, or at a landing site and go out on foot.</td>
-    <td><img src="docs/assets/img/foot.jpg" alt="On-foot firefight"><br><b>On foot</b> — a firefight on the Mesa station and a fight for the looters' transmitter at Last Ford, with shield domes, sentry turrets and your ship's fire on call.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/operations.jpg" alt="Defending a comms ring among asteroids"><br><b>Operations</b>: short missions for clients who pay you and raise your rank: haul cargo, raid, defend a comms ring, escort a convoy, catch a runner.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/wormhole.jpg" alt="A fighter entering a wormhole gate"><br><b>Wormholes</b>: gates lead to the neighbouring systems. Unstable wormholes lead to pockets with loot and enemies, and the way out closes when the timer ends.</td>
   </tr>
   <tr>
-    <td><img src="docs/assets/img/lane.jpg" alt="Trade lane"><br><b>Trade lanes and gates</b> — cruise between stations, jump to neighbouring systems.</td>
-    <td><img src="docs/assets/img/en/shipyard.jpg" alt="Shipyard"><br><b>Ships and outfitting</b> — light, medium and heavy fighters, guns, shields and engines by class.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/planets.jpg" alt="A fighter taking off from the city on Salma Prime"><br><b>Planets without loading screens</b>: fly down through the clouds to a city or a landing site, then back up to space.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/foot.jpg" alt="A sentry turret firing at looters at Last Ford"><br><b>On foot</b>: fight pirates on the Mesa station and looters at Last Ford. Call down supplies, a shield dome, sentry turrets or a rocket barrage.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/paint.jpg" alt="Painting a ship at the Helios shipyard"><br><b>Your ship</b>: light, medium and heavy fighters, guns, shields and engines by class, and paint for the hull at the shipyard.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/ranger.jpg" alt="A fighter approaching the frigate Ranger in front of the sun"><br><b>A living system</b>: trade lanes, stations and traffic around them, and the frigate Ranger: fly into its hangar to repair and re-arm.</td>
   </tr>
 </table>
 
@@ -71,6 +75,8 @@ Found a bug or have an idea? Post it in #bug-reports on Discord or [open an issu
 **Strandline** — кооперативная космическая игра в духе классических космосимов: свой корабль, торговля между станциями, работа от людей в барах, ближний бой с пиратами и вылазки в нестабильные червоточины — одному или экипажем до четырёх.
 
 В демо четыре системы, пролог с обучением и первый акт, английский и русский язык с озвучкой. Игра запускается на английском, русский включается в лобби: **Settings → Language → Русский**.
+
+**Что в демо:** лобби на четырёх пилотов, пролог и весь первый акт главами, операции («Оборона», «Конвой», «Перехват» и другие), бой с пиратским фрегатом «Багор», вылазки в нестабильные червоточины, посадка на планеты без загрузки, пеший бой с турелями и куполом, покраска корабля.
 
 - **Скачать** — [последний релиз](https://github.com/gigavat/Strandline/releases/latest): macOS (подписано Apple), Windows (в SmartScreen «Подробнее → Выполнить в любом случае»), Linux и Steam Deck.
 - **Справка** — [на русском](https://gigavat.github.io/Strandline/ru/).
