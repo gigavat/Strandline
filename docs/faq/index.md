@@ -36,7 +36,7 @@ Yes: **Easy**, **Normal** or **Hard** — in the lobby (the **Crew** panel) or i
 
 ### What happens when my ship is destroyed?
 
-The pilot ejects in a capsule and the ship is towed to the last station or spaceport you visited with its hull at 10%. The cargo and one installed item are lost, active contracts fail, your credits stay. A ship left behind in a collapsed pocket comes back the same way, at 10% hull: salvagers bring it in and send you a bill, the cargo is lost, the installed gear stays. In a story chapter, losing a ship sends you back to the last checkpoint.
+The pilot ejects in a capsule and the ship is towed to the last station or spaceport you visited with its hull at 10%. What was in the hold is lost, except contract cargo. Your credits, installed gear and active contracts stay. A ship left behind in a collapsed pocket comes back the same way, at 10% hull: salvagers bring it in and send you a bill, the cargo is lost, the installed gear stays. In a story chapter, losing a ship sends you back to the last checkpoint.
 
 ### My guns stopped firing
 

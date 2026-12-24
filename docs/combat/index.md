@@ -4,7 +4,7 @@ title: Combat
 
 # Combat
 
-<figure><img src="{{ '/assets/img/fight_shield.jpg' | relative_url }}" alt="Close dogfight, a shield lights up where it is hit"></figure>
+<figure><img src="{{ '/assets/img/fight_shield.jpg' | relative_url }}" alt="Close dogfight, a pirate ship blows up"></figure>
 
 ## Guns
 
@@ -84,4 +84,4 @@ On the starting Swift at **Normal** difficulty, two pirates are a fair fight you
 
 <figure><img src="{{ '/assets/img/en/ship_lost.jpg' | relative_url }}" alt="Ship lost window"><figcaption>What was lost and what stays.</figcaption></figure>
 
-The pilot ejects in a capsule and the wrecked ship is towed to the last station or spaceport you visited: hull at 10%, repairs cost credits. The cargo is gone, one installed item (a gun, a launcher or the shield) burns up, and active contracts fail. Credits, engine, scanner and ammo are kept. A ship left behind in a collapsed pocket is lost entirely — then a basic Swift waits for you.
+The pilot ejects in a capsule and the wrecked ship is towed to the last station or spaceport you visited: hull at 10%, repairs cost credits. The goods, spare gear and ground modules in the hold are gone. Credits, installed gear, ammo, active contracts and their cargo are kept. A ship left behind in a collapsed pocket comes back too: salvagers tow it in with its hull at 10% and send you a bill.

@@ -6,7 +6,7 @@ title: Overview
 
 <p class="lead">A co-op space game. Fly your own ship across star systems, trade, take jobs from people in station bars, fight pirates up close and dive into unstable wormholes — alone or with a crew of friends.</p>
 
-<figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="A Swift fighter in flight"></figure>
+<figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="A Condor flying past the Cobalt-7 mine"></figure>
 
 This guide covers the demo, version 0.5. [Download it on GitHub](https://github.com/gigavat/Strandline/releases/latest). Questions, bugs, ideas and pilots to fly with — on our [Discord](https://discord.gg/wCaDuG5e4b).
 

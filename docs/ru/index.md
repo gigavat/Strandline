@@ -6,7 +6,7 @@ title: Обзор
 
 <p class="lead">Кооперативная космическая игра. Летайте на своём корабле между звёздными системами, торгуйте, берите работу у людей в барах станций, деритесь с пиратами вплотную и ныряйте в нестабильные червоточины — одни или экипажем с друзьями.</p>
 
-<figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="«Стриж» в полёте"></figure>
+<figure><img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="«Кондор» пролетает мимо рудника «Кобальт-7»"></figure>
 
 Справка описывает демо, версию 0.5. [Скачать на GitHub](https://github.com/gigavat/Strandline/releases/latest). Вопросы, ошибки, идеи и напарники для полётов — в нашем [Discord](https://discord.gg/wCaDuG5e4b).
 

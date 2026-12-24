@@ -15,7 +15,7 @@ Planets have no docking rings: you land by flying into the atmosphere.
 3. Otherwise a **landing menu** opens with the cities on the planet. A city of a faction hostile to you is listed with the reason it will not take you. **Take off** is always there — pick it (or press <kbd>Esc</kbd>) to climb back to space.
 4. In the city the station menu opens, as on a station: trade, outfitting, shipyard, bar.
 
-<figure><img src="{{ '/assets/img/city_pad.jpg' | relative_url }}" alt="A Swift coming in to land on a city pad"><figcaption>Coming in to land at the “Salma Prime” spaceport.</figcaption></figure>
+<figure><img src="{{ '/assets/img/city_pad.jpg' | relative_url }}" alt="A Condor coming in to land on a city pad"><figcaption>Coming in to land at the “Salma Prime” spaceport.</figcaption></figure>
 
 **TAKEOFF** from a city lifts the ship out of the atmosphere above it and hands you the controls.
 

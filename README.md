@@ -25,7 +25,7 @@ The demo has four star systems, the story prologue with optional training and th
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/assets/readme/cards/crew.jpg" alt="Crew lobby with three pilots, each in their own strip"><br><b>Fly with a crew</b>: up to four pilots meet in the lobby, pick a chapter or an operation and launch together. If someone drops out, they can come back to the same place.</td>
+    <td width="50%" valign="top"><img src="docs/assets/readme/cards/crew.jpg" alt="Crew lobby with four pilots, each in their own strip"><br><b>Fly with a crew</b>: up to four pilots meet in the lobby, pick a chapter or an operation and launch together. If someone drops out, they can come back to the same place.</td>
     <td width="50%" valign="top"><img src="docs/assets/readme/cards/bar.jpg" alt="Foreman Tarn talking in a station bar"><br><b>A story in chapters</b>: the prologue and all of act 1, voiced in English and Russian. Play it alone or with a crew, and pick up side jobs from people in station bars.</td>
   </tr>
   <tr>
